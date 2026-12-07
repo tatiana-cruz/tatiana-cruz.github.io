@@ -1,8 +1,30 @@
 # Working papers and publications.
 # To add one: copy a block, keep the indentation, fill in the fields.
-# status: working paper | work in progress | under review | revise and resubmit | accepted | published
+# status: working paper | work in progress | under review | revise and resubmit | conditionally accepted | accepted | published
 
 working_papers:
+  - title: "The Dark Side of Anti-Corruption Politics: Unbundling Anti-Elite and Anti-Corruption Appeals in Populist Rhetoric"
+    authors: ["Tatiana Paula da Cruz"]
+    status: "conditionally accepted"
+    dissertation: true
+    note: "Registered report, conditionally accepted at the Journal of Experimental Political Science."
+    summary: >-
+      Leaders who seek to erode public support for democracy often employ populist rhetorical
+      strategies that bundle attacks against elites with criticism of government corruption. But
+      anti-corruption appeals are not exclusively populist. Politicians across the ideological
+      spectrum campaign against corruption as a way to promise better governance. Does
+      anti-corruption rhetoric nevertheless increase public tolerance for anti-democratic
+      measures, even when separated from the broader populist framing? I study this question in
+      the context of the Brazilian judiciary. I propose a 2×2 factorial survey experiment that
+      independently varies voters' exposure to anti-corruption and anti-elite rhetorical appeals
+      made by politicians against judges and measures tolerance for anti-democratic actions
+      against the courts. Pilot results demonstrate that voters can distinguish between
+      anti-corruption and anti-elite rhetoric and provide directional support for the
+      hypothesized effect. Criticism of corruption from reformist politicians may therefore risk
+      backfiring by increasing support for weakening the very institutions they seek to improve.
+    pdf: ""
+    link: ""
+
   - title: "Populism on Trial: Judicial Resilience in the Face of Populist Attacks"
     authors: ["Tatiana Paula da Cruz"]
     status: "working paper"
@@ -26,18 +48,6 @@ working_papers:
       the timing of new church openings after 2018, the paper shows that a newly opened church
       within 500 metres of a polling station raised Bolsonaro's 2022 vote share by about 0.6
       points, drawn from both persuasion and the activation of would-be spoiled ballots.
-    pdf: ""
-    link: ""
-
-  - title: "The Dark Side of Anti-Corruption Politics: Populist Spillover Effects on Public Tolerance for Anti-Democratic Measures"
-    authors: ["Tatiana Paula da Cruz"]
-    status: "working paper"
-    dissertation: true
-    note: "Registered report. Presented at Visions in Methodology, 2026."
-    summary: >-
-      A registered report proposing a 2×2 factorial survey experiment with 4,600 Brazilian
-      respondents, testing whether mainstream anti-corruption rhetoric, stripped of populist
-      framing, increases public tolerance for anti-democratic measures against courts.
     pdf: ""
     link: ""
 
